@@ -1,0 +1,597 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<krpano>
+
+
+  <data name="en_project_title"><![CDATA[IBB Golf Club 2020]]></data>
+  <data name="en_project_author_name"><![CDATA[Developed by "www.i360Limited.com"]]></data>
+  <data name="en_project_author_url"><![CDATA[http://www.i360limited.com/]]></data>
+
+
+
+  <data name="en_pano3479_title"><![CDATA[IBB Golf Club]]></data>
+  <data name="en_spotpoint3481_tooltip"><![CDATA[Hole 1 Tee-Box]]></data>
+  <data name="en_spotpoint3482_tooltip"><![CDATA[Club House]]></data>
+  <data name="en_spotpoint3483_tooltip"><![CDATA[Hole 10 Tee-Box]]></data>
+
+  <data name="en_panogroup27_title"><![CDATA[Hole 1, Par 4]]></data>
+
+  <data name="en_pano22_title"><![CDATA[Hole 1 Tee-Box]]></data>
+  <data name="en_spotpoint1351_tooltip"><![CDATA[Hole 1 Green]]></data>
+  <data name="en_pano23_title"><![CDATA[Hole 1 Ditch]]></data>
+  <data name="en_spotpoint1353_tooltip"><![CDATA[Hole 1 Lateral Water Hazard]]></data>
+  <data name="en_spotpoint1354_tooltip"><![CDATA[Hole 1 Green]]></data>
+  <data name="en_pano24_title"><![CDATA[3 Hole 1 Lateral Water Hazard]]></data>
+  <data name="en_spotpoint1355_tooltip"><![CDATA[Hole 1 Ditch]]></data>
+  <data name="en_pano25_title"><![CDATA[Hole 1 Green]]></data>
+  <data name="en_spotpoint1911_tooltip"><![CDATA[Hazard]]></data>
+  <data name="en_spotpoint1912_tooltip"><![CDATA[Hole 1 Tee-Box]]></data>
+  <data name="en_spotpoint1913_tooltip"><![CDATA[Hole 2 Tee-Box]]></data>
+
+  <data name="en_panogroup67_title"><![CDATA[Hole 2, Par 3]]></data>
+
+  <data name="en_pano65_title"><![CDATA[Hole 2 Tee-Box]]></data>
+  <data name="en_spotpoint79_tooltip"><![CDATA[Hole 2 Green]]></data>
+  <data name="en_pano66_title"><![CDATA[Hole 2 Green]]></data>
+  <data name="en_spotpoint81_tooltip"><![CDATA[Hole 2 Tee-Box]]></data>
+  <data name="en_spotpoint864_tooltip"><![CDATA[Hole 3 Tee-Box]]></data>
+
+  <data name="en_panogroup76_title"><![CDATA[Hole 3, Par 5]]></data>
+
+  <data name="en_pano73_title"><![CDATA[Hole 3 Tee Box]]></data>
+  <data name="en_spotpoint85_tooltip"><![CDATA[Hole 3 Fairway]]></data>
+  <data name="en_spotpoint86_tooltip"><![CDATA[Hole 2 Green]]></data>
+  <data name="en_spotpoint1348_tooltip"><![CDATA[Hole 3 Green]]></data>
+  <data name="en_pano74_title"><![CDATA[Hole 3 Fairway]]></data>
+  <data name="en_spotpoint84_tooltip"><![CDATA[Hole 3 Tee-Box]]></data>
+  <data name="en_pano75_title"><![CDATA[Hole 3 Green]]></data>
+  <data name="en_spotpoint82_tooltip"><![CDATA[Hole 3 Fairway]]></data>
+  <data name="en_spotpoint1349_tooltip"><![CDATA[Hole 1 Tee-Box]]></data>
+
+  <data name="en_panogroup96_title"><![CDATA[Hole 4, Par 4]]></data>
+
+  <data name="en_pano93_title"><![CDATA[Hole 4 Tee-Box]]></data>
+  <data name="en_spotpoint100_tooltip"><![CDATA[Hole 4 Bridge]]></data>
+  <data name="en_spotpoint103_tooltip"><![CDATA[Hole 3 Green]]></data>
+  <data name="en_spotpoint160_tooltip"><![CDATA[Hole 4 Green]]></data>
+  <data name="en_pano94_title"><![CDATA[Hole 4 Bridge]]></data>
+  <data name="en_spotpoint101_tooltip"><![CDATA[Hole 4 Green]]></data>
+  <data name="en_spotpoint102_tooltip"><![CDATA[Hole 4 Tee-Box]]></data>
+  <data name="en_pano95_title"><![CDATA[Hole 4 Green]]></data>
+  <data name="en_spotpoint178_tooltip"><![CDATA[Hole 4 Bridge]]></data>
+  <data name="en_spotpoint179_tooltip"><![CDATA[Hole 4 Tee-Box]]></data>
+  <data name="en_spotpoint180_tooltip"><![CDATA[Hole 5 Tee-box]]></data>
+
+  <data name="en_panogroup168_title"><![CDATA[Hole 5, Par 4]]></data>
+
+  <data name="en_pano165_title"><![CDATA[Hole 5 Tee-Box]]></data>
+  <data name="en_spotpoint171_tooltip"><![CDATA[Hole 5 Ditch]]></data>
+  <data name="en_spotpoint172_tooltip"><![CDATA[Hole 5 Green]]></data>
+  <data name="en_spotpoint173_tooltip"><![CDATA[Hole 4 Green]]></data>
+  <data name="en_pano166_title"><![CDATA[Hole 5 Ditch]]></data>
+  <data name="en_spotpoint174_tooltip"><![CDATA[Hole 5 Green]]></data>
+  <data name="en_spotpoint175_tooltip"><![CDATA[Hole 5 Green]]></data>
+  <data name="en_pano167_title"><![CDATA[Hole 5 Green]]></data>
+  <data name="en_spotpoint176_tooltip"><![CDATA[Hole 5 Tee-Box]]></data>
+  <data name="en_spotpoint177_tooltip"><![CDATA[Hole 5 Ditch]]></data>
+  <data name="en_spotpoint871_tooltip"><![CDATA[Hole 6 Tee-Box]]></data>
+
+  <data name="en_panogroup868_title"><![CDATA[Hole 6, Par 5]]></data>
+
+  <data name="en_pano865_title"><![CDATA[Hole 6 Tee-Box]]></data>
+  <data name="en_spotpoint872_tooltip"><![CDATA[Hole 5 Green]]></data>
+  <data name="en_spotpoint873_tooltip"><![CDATA[Hole 6 Water Hazard]]></data>
+  <data name="en_spotpoint1914_tooltip"><![CDATA[Hole 6 Green]]></data>
+  <data name="en_pano866_title"><![CDATA[Hole 6 Water Hazard]]></data>
+  <data name="en_spotpoint874_tooltip"><![CDATA[Hole 6 Green]]></data>
+  <data name="en_spotpoint875_tooltip"><![CDATA[Hole 6 Tee-Box]]></data>
+  <data name="en_pano867_title"><![CDATA[Hole 6 Green]]></data>
+  <data name="en_spotpoint876_tooltip"><![CDATA[Hole 6 Water Hazard]]></data>
+  <data name="en_spotpoint877_tooltip"><![CDATA[Hole 6 Tee-Box]]></data>
+  <data name="en_spotpoint886_tooltip"><![CDATA[Hole 7 Tee-Box]]></data>
+
+  <data name="en_panogroup884_title"><![CDATA[Hole 7, Par 5]]></data>
+
+  <data name="en_pano882_title"><![CDATA[Hole 7 Tee-Box]]></data>
+  <data name="en_spotpoint888_tooltip"><![CDATA[Hole 7 Green]]></data>
+  <data name="en_pano883_title"><![CDATA[Hole 7 Green]]></data>
+  <data name="en_spotpoint901_tooltip"><![CDATA[Hole 8 Tee Box]]></data>
+
+  <data name="en_panogroup896_title"><![CDATA[Hole 8, Par 3]]></data>
+
+  <data name="en_pano893_title"><![CDATA[Hole 8 Tee-Box]]></data>
+  <data name="en_spotpoint900_tooltip"><![CDATA[Hole 7 Green]]></data>
+  <data name="en_spotpoint902_tooltip"><![CDATA[Hole 8 Bridge]]></data>
+  <data name="en_pano894_title"><![CDATA[Hole 8 Bridge]]></data>
+  <data name="en_spotpoint903_tooltip"><![CDATA[Hole 8 Tee-Box]]></data>
+  <data name="en_spotpoint904_tooltip"><![CDATA[Hole 8 Green]]></data>
+  <data name="en_pano895_title"><![CDATA[Hole 8 Green]]></data>
+  <data name="en_spotpoint905_tooltip"><![CDATA[Hole 8 Bridge]]></data>
+  <data name="en_spotpoint906_tooltip"><![CDATA[Hole 8 Tee-Box]]></data>
+  <data name="en_spotpoint907_tooltip"><![CDATA[Hole 9 Tee-Box]]></data>
+
+  <data name="en_panogroup917_title"><![CDATA[Hole 9, Par 5]]></data>
+
+  <data name="en_pano913_title"><![CDATA[Hole 9 Tee-Box]]></data>
+  <data name="en_spotpoint920_tooltip"><![CDATA[Hole 8 Green]]></data>
+  <data name="en_spotpoint921_tooltip"><![CDATA[Hole 9 Fairway]]></data>
+  <data name="en_spotpoint922_tooltip"><![CDATA[Hole 9 Green]]></data>
+  <data name="en_pano914_title"><![CDATA[Hole 9 Fairway]]></data>
+  <data name="en_spotpoint923_tooltip"><![CDATA[Hole 9 Green]]></data>
+  <data name="en_spotpoint924_tooltip"><![CDATA[Hole 9 Tee-Box]]></data>
+  <data name="en_pano915_title"><![CDATA[Hole 9 Green]]></data>
+  <data name="en_spotpoint925_tooltip"><![CDATA[Hole 9 Fairway]]></data>
+  <data name="en_spotpoint926_tooltip"><![CDATA[Hole 9 Tee-Box]]></data>
+  <data name="en_spotpoint1111_tooltip"><![CDATA[Hole 10 Tee-Box]]></data>
+
+  <data name="en_panogroup1080_title"><![CDATA[Hole 10, Par 4]]></data>
+
+  <data name="en_pano1076_title"><![CDATA[Hole 10 Tee-Box]]></data>
+  <data name="en_spotpoint1112_tooltip"><![CDATA[Hole 9 Green]]></data>
+  <data name="en_spotpoint1113_tooltip"><![CDATA[Hole 10 Bridge]]></data>
+  <data name="en_spotpoint1915_tooltip"><![CDATA[Hole 10 Green]]></data>
+  <data name="en_pano1073_title"><![CDATA[Hole 10 Bridge]]></data>
+  <data name="en_spotpoint1114_tooltip"><![CDATA[Hole 10 Drink Spot]]></data>
+  <data name="en_spotpoint1115_tooltip"><![CDATA[Hole 10 Tee-Box]]></data>
+  <data name="en_spotpoint1117_tooltip"><![CDATA[Hole 10 Green]]></data>
+  <data name="en_pano1074_title"><![CDATA[Hole 10 Drink Spot]]></data>
+  <data name="en_spotpoint1116_tooltip"><![CDATA[Hole 10 Green]]></data>
+  <data name="en_spotpoint1118_tooltip"><![CDATA[Hole 10 Bridge]]></data>
+  <data name="en_pano1077_title"><![CDATA[Hole 10 Green]]></data>
+  <data name="en_spotpoint1119_tooltip"><![CDATA[Hole 10 Tee-Box]]></data>
+  <data name="en_spotpoint1120_tooltip"><![CDATA[Hole 10 Bridge]]></data>
+  <data name="en_spotpoint1129_tooltip"><![CDATA[Hole 11 Tee-Box]]></data>
+
+  <data name="en_panogroup1125_title"><![CDATA[Hole 11, Par 5]]></data>
+
+  <data name="en_pano1121_title"><![CDATA[Hole 11 Tee-Box]]></data>
+  <data name="en_spotpoint1130_tooltip"><![CDATA[Hole 10 Green]]></data>
+  <data name="en_spotpoint1139_tooltip"><![CDATA[Drive Range View]]></data>
+  <data name="en_spotpoint1140_tooltip"><![CDATA[Hole 11 Tee-Box]]></data>
+  <data name="en_spotpoint1916_tooltip"><![CDATA[Hole 11 Green]]></data>
+  <data name="en_pano1122_title"><![CDATA[Drive Range]]></data>
+  <data name="en_spotpoint1141_tooltip"><![CDATA[Hole 11 Tee-Box]]></data>
+  <data name="en_spotpoint1142_tooltip"><![CDATA[Hole 11 Green]]></data>
+  <data name="en_pano1123_title"><![CDATA[ Hole 11 Hazard]]></data>
+  <data name="en_spotpoint1136_tooltip"><![CDATA[Drive Range View]]></data>
+  <data name="en_spotpoint1137_tooltip"><![CDATA[Hole 11 Green]]></data>
+  <data name="en_spotpoint1138_tooltip"><![CDATA[Hole 11 Tee-Box]]></data>
+  <data name="en_pano1124_title"><![CDATA[Hole 11 Green]]></data>
+  <data name="en_spotpoint1280_tooltip"><![CDATA[Hole 11 Hazard]]></data>
+  <data name="en_spotpoint1281_tooltip"><![CDATA[Hole 11 Tee-Box]]></data>
+  <data name="en_spotpoint1282_tooltip"><![CDATA[Hole 12 Tee-Box]]></data>
+
+  <data name="en_panogroup1236_title"><![CDATA[Hole 12, Par 3]]></data>
+
+  <data name="en_pano1233_title"><![CDATA[Hole 12 Tee-Box]]></data>
+  <data name="en_spotpoint1277_tooltip"><![CDATA[Hole 12 Bridge]]></data>
+  <data name="en_spotpoint1278_tooltip"><![CDATA[Hole 12 Green]]></data>
+  <data name="en_spotpoint1279_tooltip"><![CDATA[Hole 11 Green]]></data>
+  <data name="en_pano1234_title"><![CDATA[Hole 12 Bridge]]></data>
+  <data name="en_spotpoint1283_tooltip"><![CDATA[Hole 12 Tee-Box]]></data>
+  <data name="en_spotpoint1284_tooltip"><![CDATA[Hole 12 Green]]></data>
+  <data name="en_pano1235_title"><![CDATA[Hole 12 Green]]></data>
+  <data name="en_spotpoint1285_tooltip"><![CDATA[Hole 12 Tee-Box]]></data>
+  <data name="en_spotpoint1286_tooltip"><![CDATA[Hole 12 Bridge]]></data>
+  <data name="en_spotpoint1287_tooltip"><![CDATA[Hole 13 Tee-Box]]></data>
+
+  <data name="en_panogroup1243_title"><![CDATA[Hole 13, Par4]]></data>
+
+  <data name="en_pano1239_title"><![CDATA[Hole 13 Tee-Box]]></data>
+  <data name="en_spotpoint1288_tooltip"><![CDATA[Hole 12 Green]]></data>
+  <data name="en_spotpoint1292_tooltip"><![CDATA[Hole 13 Bridge]]></data>
+  <data name="en_spotpoint1293_tooltip"><![CDATA[Hole 13 Green]]></data>
+  <data name="en_pano1240_title"><![CDATA[Hole 13 Bridge]]></data>
+  <data name="en_spotpoint1294_tooltip"><![CDATA[Hole 13 Tee-Box]]></data>
+  <data name="en_spotpoint1295_tooltip"><![CDATA[Hole 13 Green]]></data>
+  <data name="en_pano1241_title"><![CDATA[Hole 13 Green]]></data>
+  <data name="en_spotpoint1296_tooltip"><![CDATA[Hole 13 Bridge]]></data>
+  <data name="en_spotpoint1297_tooltip"><![CDATA[Hole 13 Tee-Box]]></data>
+  <data name="en_spotpoint1298_tooltip"><![CDATA[Hole 14 Tee-Box]]></data>
+
+  <data name="en_panogroup1248_title"><![CDATA[Hole 14, Par 5]]></data>
+
+  <data name="en_pano1245_title"><![CDATA[Hole 14 Tee-Box]]></data>
+  <data name="en_spotpoint1299_tooltip"><![CDATA[Hole 13 Tee-Box]]></data>
+  <data name="en_pano1246_title"><![CDATA[Hole 14 Green]]></data>
+  <data name="en_spotpoint1301_tooltip"><![CDATA[Hole 14 Tee-Box]]></data>
+
+  <data name="en_panogroup1253_title"><![CDATA[Hole 15, Par 4]]></data>
+
+  <data name="en_pano1249_title"><![CDATA[Hole 15 Tee-Box]]></data>
+  <data name="en_spotpoint1305_tooltip"><![CDATA[Hole 14 Green]]></data>
+  <data name="en_spotpoint1306_tooltip"><![CDATA[Hole 15 Hazard]]></data>
+  <data name="en_spotpoint1307_tooltip"><![CDATA[Hole 15 Green]]></data>
+  <data name="en_pano1250_title"><![CDATA[Hole 15 Hazard]]></data>
+  <data name="en_spotpoint1309_tooltip"><![CDATA[Hole 15 Green]]></data>
+  <data name="en_pano1251_title"><![CDATA[Hole 15 Green]]></data>
+  <data name="en_spotpoint1310_tooltip"><![CDATA[Hole 15 Tee-Box]]></data>
+  <data name="en_spotpoint1311_tooltip"><![CDATA[Hole 15 hazard]]></data>
+  <data name="en_spotpoint1312_tooltip"><![CDATA[Hole 16 Tee-Box]]></data>
+
+  <data name="en_panogroup1258_title"><![CDATA[Hole 16, Par 3]]></data>
+
+  <data name="en_pano1255_title"><![CDATA[Hole 16 Tee-Box]]></data>
+  <data name="en_spotpoint1313_tooltip"><![CDATA[Hole 15 Tee-Box]]></data>
+  <data name="en_spotpoint1314_tooltip"><![CDATA[Hole 16 Green]]></data>
+  <data name="en_pano1256_title"><![CDATA[Hole 16 Green]]></data>
+  <data name="en_spotpoint1315_tooltip"><![CDATA[Hole 16 Tee-Box]]></data>
+  <data name="en_spotpoint1316_tooltip"><![CDATA[Hole 17 Tee-Box]]></data>
+
+  <data name="en_panogroup1268_title"><![CDATA[Hole 17, Par 4]]></data>
+
+  <data name="en_pano1264_title"><![CDATA[ Hole 17 Tee-Box]]></data>
+  <data name="en_spotpoint1317_tooltip"><![CDATA[Hole 16 Green]]></data>
+  <data name="en_spotpoint1318_tooltip"><![CDATA[Hole 17 Drive]]></data>
+  <data name="en_spotpoint1319_tooltip"><![CDATA[Hole 17 Green]]></data>
+  <data name="en_pano1265_title"><![CDATA[Hole 17 Fairway]]></data>
+  <data name="en_spotpoint1320_tooltip"><![CDATA[Hole 17 Green]]></data>
+  <data name="en_spotpoint1321_tooltip"><![CDATA[Hole 17 Tee-Box]]></data>
+  <data name="en_pano1266_title"><![CDATA[Hole 17 Green]]></data>
+  <data name="en_spotpoint1322_tooltip"><![CDATA[Hole 17 Tee-Box]]></data>
+  <data name="en_spotpoint1323_tooltip"><![CDATA[Hole 18 Tee-Box]]></data>
+
+  <data name="en_panogroup1274_title"><![CDATA[Hole 18, Par 4]]></data>
+
+  <data name="en_pano1270_title"><![CDATA[Hole 18 Tee-Box]]></data>
+  <data name="en_spotpoint1324_tooltip"><![CDATA[Hole 17 Green]]></data>
+  <data name="en_spotpoint1325_tooltip"><![CDATA[Hole 18 Fairway]]></data>
+  <data name="en_pano1271_title"><![CDATA[Hole 18 fairway]]></data>
+  <data name="en_spotpoint1326_tooltip"><![CDATA[Hole 18 Green]]></data>
+  <data name="en_spotpoint1327_tooltip"><![CDATA[Hole 18 Tee-Box]]></data>
+  <data name="en_pano1272_title"><![CDATA[Hole 18 Green]]></data>
+  <data name="en_spotpoint1328_tooltip"><![CDATA[Hole 18 fairway]]></data>
+  <data name="en_spotpoint1329_tooltip"><![CDATA[Hole 18 Tee-Box]]></data>
+
+  <data name="en_panogroup1108_title"><![CDATA[Club House]]></data>
+
+  <data name="en_pano2465_title"><![CDATA[Pavement]]></data>
+  <data name="en_spotpoint2468_tooltip"><![CDATA[Reception]]></data>
+  <data name="en_spotpoint2469_tooltip"><![CDATA[Parking Lot]]></data>
+  <data name="en_spotpoint2470_tooltip"><![CDATA[Pro-Shop]]></data>
+  <data name="en_spotpoint2485_tooltip"><![CDATA[Tenis Court]]></data>
+  <data name="en_pano1088_title"><![CDATA[Reception]]></data>
+  <data name="en_spotpoint2471_tooltip"><![CDATA[Parking Lot]]></data>
+  <data name="en_spotpoint2472_tooltip"><![CDATA[Pavement]]></data>
+  <data name="en_spotpoint2473_tooltip"><![CDATA[Bar]]></data>
+  <data name="en_spotpicture4263_tooltip"><![CDATA[View IBB Golf Club Map]]></data>
+  <data name="en_pano1089_title"><![CDATA[Lounge]]></data>
+  <data name="en_spotpoint3113_tooltip"><![CDATA[Bar]]></data>
+  <data name="en_spotpoint3114_tooltip"><![CDATA[Reception]]></data>
+  <data name="en_pano1090_title"><![CDATA[Bar]]></data>
+  <data name="en_spotpoint2474_tooltip"><![CDATA[Restaurant]]></data>
+  <data name="en_spotpoint2475_tooltip"><![CDATA[Reception]]></data>
+  <data name="en_pano1091_title"><![CDATA[Restaurant]]></data>
+  <data name="en_spotpoint2476_tooltip"><![CDATA[Bar]]></data>
+  <data name="en_spotpoint2477_tooltip"><![CDATA[Seat Out]]></data>
+  <data name="en_pano1092_title"><![CDATA[Seat-Out]]></data>
+  <data name="en_spotpoint2478_tooltip"><![CDATA[Course View]]></data>
+  <data name="en_spotpoint2479_tooltip"><![CDATA[Restaurant]]></data>
+  <data name="en_pano1085_title"><![CDATA[Seat out]]></data>
+  <data name="en_spotpoint2480_tooltip"><![CDATA[Seat-out]]></data>
+  <data name="en_pano1084_title"><![CDATA[Pro-Shop]]></data>
+  <data name="en_spotpoint2481_tooltip"><![CDATA[Pavement]]></data>
+  <data name="en_pano1087_title"><![CDATA[Tenis Court]]></data>
+  <data name="en_spotpoint2482_tooltip"><![CDATA[Club House]]></data>
+  <data name="en_pano21_title"><![CDATA[Parking Lot]]></data>
+  <data name="en_spotpoint2483_tooltip"><![CDATA[Club House]]></data>
+  <data name="en_spotpoint2484_tooltip"><![CDATA[Hole 1 Tee-Box]]></data>
+
+
+
+
+	<data name="en_project_floor_title"><![CDATA[IBB Golf Club 2020]]></data>
+	<data name="en_spotmap64_tooltip"><![CDATA[Hole 1]]></data>
+	<data name="en_spotmap72_tooltip"><![CDATA[Hole 2]]></data>
+	<data name="en_spotmap2496_tooltip"><![CDATA[IBB Golf Club]]></data>
+	<data name="en_spotmap2796_tooltip"><![CDATA[Club House]]></data>
+	<data name="en_spotmap2797_tooltip"><![CDATA[Hole 3]]></data>
+	<data name="en_spotmap2798_tooltip"><![CDATA[Hole 4]]></data>
+	<data name="en_spotmap2799_tooltip"><![CDATA[Hole 5]]></data>
+	<data name="en_spotmap2800_tooltip"><![CDATA[Hole 6]]></data>
+	<data name="en_spotmap2801_tooltip"><![CDATA[Hole 7]]></data>
+	<data name="en_spotmap2802_tooltip"><![CDATA[Hole 8]]></data>
+	<data name="en_spotmap2803_tooltip"><![CDATA[Hole 9]]></data>
+	<data name="en_spotmap2804_tooltip"><![CDATA[Hole 10]]></data>
+	<data name="en_spotmap2805_tooltip"><![CDATA[Hole 11]]></data>
+	<data name="en_spotmap2806_tooltip"><![CDATA[Hole 12]]></data>
+	<data name="en_spotmap2807_tooltip"><![CDATA[Hole 13]]></data>
+	<data name="en_spotmap2808_tooltip"><![CDATA[Hole 14]]></data>
+	<data name="en_spotmap2809_tooltip"><![CDATA[Hole 15]]></data>
+	<data name="en_spotmap2810_tooltip"><![CDATA[Hole 16]]></data>
+	<data name="en_spotmap2811_tooltip"><![CDATA[Hole 17]]></data>
+	<data name="en_spotmap2812_tooltip"><![CDATA[Hole 18]]></data>
+	<data name="en_spotmap3478_tooltip"><![CDATA[Tenis Court]]></data>
+
+	<data name="en_panogroup27_floor_title"><![CDATA[Hole 1, Par 4]]></data>
+	<data name="en_spotmap58_tooltip"><![CDATA[Club Parking Lot]]></data>
+	<data name="en_spotmap60_tooltip"><![CDATA[Hole 1 Tee-Box]]></data>
+	<data name="en_spotmap61_tooltip"><![CDATA[Hole 1 Ditch]]></data>
+	<data name="en_spotmap62_tooltip"><![CDATA[Hole 1 Water Hazard]]></data>
+	<data name="en_spotmap63_tooltip"><![CDATA[Hole 1 Green]]></data>
+	<data name="en_panogroup67_floor_title"><![CDATA[Hole 2, Par 3]]></data>
+	<data name="en_spotmap70_tooltip"><![CDATA[Hole 2 Tee-Box]]></data>
+	<data name="en_spotmap71_tooltip"><![CDATA[Hole 2 Green]]></data>
+	<data name="en_panogroup76_floor_title"><![CDATA[Hole 3, Par 5]]></data>
+	<data name="en_spotmap88_tooltip"><![CDATA[Hole 3 Tee-Box]]></data>
+	<data name="en_spotmap89_tooltip"><![CDATA[Hole 3 Fairway]]></data>
+	<data name="en_spotmap90_tooltip"><![CDATA[Hole 3 Green]]></data>
+	<data name="en_panogroup96_floor_title"><![CDATA[Hole 4, Par 4]]></data>
+	<data name="en_spotmap162_tooltip"><![CDATA[Hole 4 Tee-Box]]></data>
+	<data name="en_spotmap163_tooltip"><![CDATA[Hole 9 Bridge]]></data>
+	<data name="en_spotmap164_tooltip"><![CDATA[Hole 4 Green]]></data>
+	<data name="en_panogroup168_floor_title"><![CDATA[Hole 5, Par 4]]></data>
+	<data name="en_spotmap861_tooltip"><![CDATA[Hole 5 Tee-Box]]></data>
+	<data name="en_spotmap862_tooltip"><![CDATA[Hole 5 Ditch]]></data>
+	<data name="en_spotmap863_tooltip"><![CDATA[Hole 5 Green]]></data>
+	<data name="en_panogroup868_floor_title"><![CDATA[Hole 6, Par 5]]></data>
+	<data name="en_spotmap879_tooltip"><![CDATA[Hole 6 Tee-Box]]></data>
+	<data name="en_spotmap880_tooltip"><![CDATA[Hole 6 Water Hazard]]></data>
+	<data name="en_spotmap881_tooltip"><![CDATA[Hole 6 Green]]></data>
+	<data name="en_panogroup884_floor_title"><![CDATA[Hole 7, Par 5]]></data>
+	<data name="en_spotmap891_tooltip"><![CDATA[Hole 7 Tee-Box]]></data>
+	<data name="en_spotmap892_tooltip"><![CDATA[Hole 7 Green]]></data>
+	<data name="en_panogroup896_floor_title"><![CDATA[Hole 8, Par 3]]></data>
+	<data name="en_spotmap909_tooltip"><![CDATA[Hole 8 Tee-Box]]></data>
+	<data name="en_spotmap910_tooltip"><![CDATA[Hole 8 Bridge]]></data>
+	<data name="en_spotmap911_tooltip"><![CDATA[Hole 8 Green]]></data>
+	<data name="en_panogroup917_floor_title"><![CDATA[Hole 9, Par 5]]></data>
+	<data name="en_spotmap928_tooltip"><![CDATA[Hole 9 Tee-Box]]></data>
+	<data name="en_spotmap929_tooltip"><![CDATA[Hole 9 Fairway]]></data>
+	<data name="en_spotmap930_tooltip"><![CDATA[Hole 9 Green]]></data>
+	<data name="en_panogroup1080_floor_title"><![CDATA[Hole 10, Par 4]]></data>
+	<data name="en_spotmap1131_tooltip"><![CDATA[Hole 10 Tee-Box]]></data>
+	<data name="en_spotmap1132_tooltip"><![CDATA[Hole 10 Bridge]]></data>
+	<data name="en_spotmap1133_tooltip"><![CDATA[Drink Spot]]></data>
+	<data name="en_spotmap1134_tooltip"><![CDATA[Hole 10 Green]]></data>
+	<data name="en_spotmap1135_tooltip"><![CDATA[Course View]]></data>
+	<data name="en_panogroup1125_floor_title"><![CDATA[Hole 11, Par 5]]></data>
+	<data name="en_spotmap1144_tooltip"><![CDATA[Hole 11 Tee-Box]]></data>
+	<data name="en_spotmap1145_tooltip"><![CDATA[Drive Range View]]></data>
+	<data name="en_spotmap1146_tooltip"><![CDATA[Hole 11 Hazard]]></data>
+	<data name="en_spotmap1147_tooltip"><![CDATA[Hole 11 Green]]></data>
+	<data name="en_panogroup1236_floor_title"><![CDATA[Hole 12, Par 3]]></data>
+	<data name="en_spotmap1289_tooltip"><![CDATA[Hole 12 Tee-Box]]></data>
+	<data name="en_spotmap1290_tooltip"><![CDATA[]]></data>
+	<data name="en_spotmap1291_tooltip"><![CDATA[Hole 12 Green]]></data>
+	<data name="en_panogroup1243_floor_title"><![CDATA[Hole 13, Par4]]></data>
+	<data name="en_spotmap1343_tooltip"><![CDATA[Hole 13 Tee-Box]]></data>
+	<data name="en_spotmap1344_tooltip"><![CDATA[Hole 13 Bridge]]></data>
+	<data name="en_spotmap1345_tooltip"><![CDATA[Hole 13 Green]]></data>
+	<data name="en_panogroup1248_floor_title"><![CDATA[Hole 14, Par 5]]></data>
+	<data name="en_spotmap1346_tooltip"><![CDATA[Hole 14 Tee-Box]]></data>
+	<data name="en_spotmap1347_tooltip"><![CDATA[Hole 14 Green]]></data>
+	<data name="en_panogroup1253_floor_title"><![CDATA[Hole 15, Par 4]]></data>
+	<data name="en_spotmap1340_tooltip"><![CDATA[Hole 15 Tee-Box]]></data>
+	<data name="en_spotmap1341_tooltip"><![CDATA[Hole 15 Hazard]]></data>
+	<data name="en_spotmap1342_tooltip"><![CDATA[Hole 15 Green]]></data>
+	<data name="en_panogroup1258_floor_title"><![CDATA[Hole 16, Par 3]]></data>
+	<data name="en_spotmap1338_tooltip"><![CDATA[]]></data>
+	<data name="en_spotmap1339_tooltip"><![CDATA[Hole 16 Green]]></data>
+	<data name="en_panogroup1268_floor_title"><![CDATA[Hole 17, Par 4]]></data>
+	<data name="en_spotmap1335_tooltip"><![CDATA[Hole 17 Tee-Box]]></data>
+	<data name="en_spotmap1336_tooltip"><![CDATA[Hole 17 Fairway]]></data>
+	<data name="en_spotmap1337_tooltip"><![CDATA[Hole 17 Green]]></data>
+	<data name="en_panogroup1274_floor_title"><![CDATA[Hole 18, Par 4]]></data>
+	<data name="en_spotmap1331_tooltip"><![CDATA[Hole 18 Tee-Box]]></data>
+	<data name="en_spotmap1332_tooltip"><![CDATA[Hole 18 Fairway]]></data>
+	<data name="en_spotmap1333_tooltip"><![CDATA[Hole 18 Green]]></data>
+	<data name="en_panogroup1108_floor_title"><![CDATA[Club House]]></data>
+	<data name="en_spotmap2487_tooltip"><![CDATA[Parking Lot]]></data>
+	<data name="en_spotmap2488_tooltip"><![CDATA[Pavement]]></data>
+	<data name="en_spotmap2489_tooltip"><![CDATA[Reception]]></data>
+	<data name="en_spotmap2490_tooltip"><![CDATA[Pro-Shop]]></data>
+	<data name="en_spotmap2491_tooltip"><![CDATA[Bar]]></data>
+	<data name="en_spotmap2492_tooltip"><![CDATA[Restaurant]]></data>
+	<data name="en_spotmap2493_tooltip"><![CDATA[Seat-Out]]></data>
+	<data name="en_spotmap2494_tooltip"><![CDATA[Course View]]></data>
+	<data name="en_spotmap2495_tooltip"><![CDATA[Tenis Court]]></data>
+
+  <data name="en_button1tooltip"><![CDATA[VR Developed by i360Limited.com]]></data>
+  <data name="en_button1onclick152357openurlwebsiteurl"><![CDATA[http://i360limited.com/]]></data>
+  <data name="en_controlBar_classiczoomInTip"><![CDATA[Zoom in]]></data>
+  <data name="en_controlBar_classiczoomOutTip"><![CDATA[Zoom out]]></data>
+  <data name="en_controlBar_classicopenFsTip"><![CDATA[Enter fullscreen]]></data>
+  <data name="en_controlBar_classiccloseFsTip"><![CDATA[Exit fullscreen]]></data>
+  <data name="en_controlBar_classicautorotateOnTip"><![CDATA[Start autorotation]]></data>
+  <data name="en_controlBar_classicautorotateOffTip"><![CDATA[Stop autorotation]]></data>
+  <data name="en_controlBar_classicsoundsOnTip"><![CDATA[Start sounds]]></data>
+  <data name="en_controlBar_classicsoundsOffTip"><![CDATA[Stop sounds]]></data>
+  <data name="en_controlBar_classicshowSpotsTip"><![CDATA[Show hotspots]]></data>
+  <data name="en_controlBar_classichideSpotsTip"><![CDATA[Hide hotspots]]></data>
+  <data name="en_controlBar_classicshowThumbnailsTip"><![CDATA[Show thumbnails]]></data>
+  <data name="en_controlBar_classichideThumbnailsTip"><![CDATA[Hide thumbnails]]></data>
+  <data name="en_controlBar_classicdisplayHelpTip"><![CDATA[Show help screen]]></data>
+  <data name="en_controlBar_classichideHelpTip"><![CDATA[Hide help screen]]></data>
+  <data name="en_controlBar_classicenterVRTip"><![CDATA[VR mode]]></data>
+  <data name="en_controlBar_classicenterVRNotTip"><![CDATA[VR mode is unavailable]]></data>
+  <data name="en_controlBar_classicdisplayControlsTip"><![CDATA[Show controls]]></data>
+  <data name="en_controlBar_classichideControlsTip"><![CDATA[Hide controls]]></data>
+  <data name="en_prevnexttheme1prevSceneTip"><![CDATA[Previous Scene]]></data>
+  <data name="en_prevnexttheme1nextSceneTip"><![CDATA[Next Scene]]></data>
+  <data name="en_logo2websiteurl"><![CDATA[http://www.ibbgolfclub.org.ng/]]></data>
+  <data name="en_logo2tooltipText"><![CDATA[Open website]]></data>
+  <data name="en_buttontooltip"><![CDATA[Visit Us On Google]]></data>
+  <data name="en_buttononclick108731openurlwebsiteurl"><![CDATA[https://goo.gl/maps/fmVubRF4tTdKJPCB8]]></data>
+  <data name="en_button2tooltip"><![CDATA[Social Share]]></data>
+  <data name="en_button4tooltip"><![CDATA[info]]></data>
+  <data name="en_button4onclick155592webVideoViewer|webVideoViewer|toggle_webvideovideo_url"><![CDATA[https://youtu.be/DjNZqBMBC0k]]></data>
+  <data name="en_button4onclick155592webVideoViewer|webVideoViewer|toggle_webvideovideo_title"><![CDATA[]]></data>
+  <data name="en_button3tooltip"><![CDATA[info]]></data>
+  <data name="en_floorPlanmenu_label"><![CDATA[Select a Hole/Location]]></data>
+  <data name="en_floorPlandisplay_close_text"><![CDATA[Close]]></data>
+  <data name="en_socialShareclose_text"><![CDATA[Close]]></data>
+  <data name="en_socialShareembed_text"><![CDATA[Copy paste this code in your page to embed this virtual tour]]></data>
+  <data name="en_socialShareembed_width_label"><![CDATA[Width]]></data>
+  <data name="en_socialShareembed_height_label"><![CDATA[Height]]></data>
+  <data name="en_contextmenuopenwebsitelabel1"><![CDATA[+234 803 618 2896]]></data>
+  <data name="en_contextmenuwebsiteurl1"><![CDATA[http://i360limited.com/]]></data>
+  <data name="en_contextmenuopenwebsitelabel2"><![CDATA[IBB Internationa Golf and Country Club]]></data>
+  <data name="en_contextmenuwebsiteurl2"><![CDATA[http://www.ibbgolfclub.org.ng/]]></data>
+  <data name="en_contextmenuopenFsLabel"><![CDATA[Enter Fullscreen]]></data>
+  <data name="en_contextmenucloseFsLabel"><![CDATA[Exit Fullscreen]]></data>
+  <data name="en_contextmenuopenVrLabel"><![CDATA[Enter VR mode]]></data>
+  <data name="en_contextmenunormallabel"><![CDATA[Normal View]]></data>
+  <data name="en_contextmenufisheyelabel"><![CDATA[Fisheye View]]></data>
+  <data name="en_contextmenuarchitecturallabel"><![CDATA[Architectural View]]></data>
+  <data name="en_contextmenustereographiclabel"><![CDATA[Stereographic View]]></data>
+  <data name="en_contextmenupanninilabel"><![CDATA[Pannini View]]></data>
+  <data name="en_contextmenulittleplanetlabel"><![CDATA[Little Planet View]]></data>
+  <data name="en_contextmenufisheyeballlabel"><![CDATA[Fisheye Ball View]]></data>
+  <data name="en_descriptiondescription_title"><![CDATA[ABOUT BMC]]></data>
+  <data name="en_descriptiondisplay_close_text"><![CDATA[Close]]></data>
+  <data name="en_galleryplay_text"><![CDATA[Play / Pause]]></data>
+  <data name="en_gallerynavprev_text"><![CDATA[Previous]]></data>
+  <data name="en_gallerynavnext_text"><![CDATA[Next]]></data>
+  <data name="en_galleryfullscreen_text"><![CDATA[Fullscreen mode]]></data>
+  <data name="en_galleryclose_text"><![CDATA[Close]]></data>
+  <data name="en_gallerypicture_title3"><![CDATA[]]></data>
+  <data name="en_gallerypicture_caption3"><![CDATA[]]></data>
+  <data name="en_description1display_close_text"><![CDATA[Close]]></data>
+  <data name="en_websiteViewerfullscreen_text"><![CDATA[Fullscreen mode]]></data>
+  <data name="en_websiteViewerclose_text"><![CDATA[Close]]></data>
+  <data name="en_webVideoViewerfullscreen_text"><![CDATA[Fullscreen mode]]></data>
+  <data name="en_webVideoViewerclose_text"><![CDATA[Close]]></data>
+  <data name="en_button5tooltip"><![CDATA[Show/Hide Map]]></data>
+
+
+  <data name="en_vr_setup_hmd0"><![CDATA[SELECT YOUR HMD]]></data>
+  <data name="en_vr_setup_advanced"><![CDATA[ADVANCED SETTINGS]]></data>
+  <data name="en_vr_setup_title"><![CDATA[WEB VR SETTINGS]]></data>
+  <data name="en_vr_setup_dvn1"><![CDATA[Device:]]></data>
+  <data name="en_vr_setup_siz1"><![CDATA[Screen size:]]></data>
+  <data name="en_vr_setup_ipd1"><![CDATA[IPD:]]></data>
+  <data name="en_vr_setup_hmd1"><![CDATA[HMD:]]></data>
+  <data name="en_vr_setup_hmd3"><![CDATA[Customize]]></data>
+  <data name="en_vr_setup_cal"><![CDATA[Calibrate gyroscope]]></data>
+  <data name="en_vr_setup_sav"><![CDATA[SAVE]]></data>
+  <data name="en_vr_setup_rst"><![CDATA[RESET]]></data>
+  <data name="en_vr_setup_simple"><![CDATA[SIMPLE]]></data>
+  <data name="en_vr_setup_cls"><![CDATA[CLOSE]]></data>
+  <data name="en_vr_setup_m31"><![CDATA[HMD SETTINGS]]></data>
+  <data name="en_vr_setup_fov1"><![CDATA[FOV:]]></data>
+  <data name="en_vr_setup_dst1"><![CDATA[Distortion:]]></data>
+  <data name="en_vr_setup_d2tx"><![CDATA[Distortion 2:]]></data>
+  <data name="en_vr_setup_vig1"><![CDATA[Vignette:]]></data>
+  <data name="en_vr_setup_cac1"><![CDATA[Chromatic aberration:]]></data>
+  <data name="en_vr_setup_olp1"><![CDATA[Overlap:]]></data>
+  <data name="en_vr_setup_m35"><![CDATA[RETURN]]></data>
+  <data name="en_vr_setup_cb1"><![CDATA[GYROSCOPE]]></data>
+  <data name="en_vr_setup_cb2"><![CDATA[Place the device on a flat and[br]stable surface and tab CALIBRATE[br]to correct a gyroscope drifting.]]></data>
+  <data name="en_vr_setup_cb3"><![CDATA[CALIBRATE]]></data>
+  <data name="en_vr_setup_cb4"><![CDATA[RESET]]></data>
+  <data name="en_vr_setup_cb5"><![CDATA[RETURN]]></data>
+  <data name="en_vr_setup_cb6"><![CDATA[Calibrating...]]></data>
+  <data name="en_vr_setup_cb7"><![CDATA[Successful calibration]]></data>
+  <data name="en_vr_setup_cb8"><![CDATA[Calibration failed]]></data>
+  <data name="en_vr_setup_unavailable"><![CDATA[VR mode[br]is unavailable on your device]]></data>
+
+
+  <data name="en_project_description"><![CDATA[IBB International Golf and Country Club, bisected by a number of streams, ponds and lakes with about 25 bridges, is one of the most beautiful parkland courses in sub-saharan Africa, occupying a total area of approximately 101 hectares and the playing distance of 6,098 metres.&nbsp;<div><br></div><div>Located in the choicest part of Abuja, very close to the Presidential Villa and the Nigerian National Assembly. Built in 1990, the IBB Golf Course maintains an ecological balance between the wildlife and humans.&nbsp;</div><div><br></div><div>Prior to construction, the area was a very thick forest, compartmentalized by many small meandering river flows, and housing assorted wild animals and birds. Today it is about the only place in the bustling and heavily developed part of Abuja, or indeed anywhere in Nigeria, where animals such as crocodiles, monkeys and pythons are found in their natural habitat, harmlessly sharing nature with golfers and their visitors. As part of the golf course development, the rivers have been dredged to create lakes and enhance aquatic life and beauty</div><div><br></div><div><p align="center" style="margin-bottom: 0.0001pt; text-align: center;"><b><u><span style="font-size: 13.5pt; font-family: 'Times New Roman', serif;">ADDRESS/CONTACT<o:p></o:p></span></u></b></p><p align="center" style="margin-bottom: 0.0001pt; text-align: center;"><span style="font-size: 13.5pt; font-family: 'Times New Roman', serif;">&nbsp;</span><span style="font-family: 'Times New Roman', serif; font-size: 13.5pt;">41Udi Hill Street, off Aso Dr, 900211,Maitama, Abuja, Nigeria</span></p><p align="center" style="margin-bottom: 0.0001pt; text-align: center;"><span style="font-size: 13.5pt; font-family: 'Times New Roman', serif;">&nbsp;</span><span style="font-family: 'Times New Roman', serif; font-size: 13.5pt;">ibbgolfclub.org.ng&nbsp; | &nbsp;&nbsp;09 780 9488</span></p></div><div></div>]]></data>
+
+
+
+
+  <data name="en_panogroup27_description"><![CDATA[<p>This is a straight par four (4) of approximately 355 metres to the green. Looking down from the tee-box is a clear view of the Abuja Central Business District, showing the Federal Secretariat and other magnificent buildings in the city. Bisecting the hole at 110m from the Tee-box is a ditch, a lateral hazard at the right. At the left of the Hole, to the green is a pond and a lateral water hazard. At the both sides of the hole are assemblage of palm trees, ornamental palms and other trees. There are 7 bunkers on this hole. The first is at the right and at about 220m to the green followed by the second and third at 155m and 75m respectively on the left side of the fairway.</p>        <p>On the left side of the green are two fairly deep bunkers, measuring about 1.1m and on the left are two normal bunkers. Some players prefer laying up instead of attacking the green for the fear of these bunkers. The green is elevated and heaped towards the centre and then slopes downwards to the back.</p>]]></data>
+
+
+
+
+
+
+  <data name="en_panogroup67_description"><![CDATA[<h4><font color="#073763">Hole 2</font></h4>        <p>This hole is a straight par 3 of approximately 157 metres that is parallel to Hole 1. On the left is a pond, a lateral water hazard, which it shares with Hole 1. On the right is a rough made up of shade trees that shield Hole 3 tee box from Hole 2 bad shots. On the right, about 12m to the green is a normal bunker and there is a second bunker behind the green, which a player notices when he/she overdrives the green. The green is egg-shaped and relatively elevated.</p>]]></data>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</krpano>
